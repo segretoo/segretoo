@@ -1,8 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header&)
-
-<h1>Hi. I'm Moonjeong. 🙌</h1>
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Moonjeong%20Kim&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=60&descColor=ffffff&animation=fadeIn)
 
 안녕하세요. <strong>풀스택 개발자 김문정</strong>입니다.
 
@@ -14,12 +12,15 @@
 
 <h2>👋 About Me 👋</h2>
 
-```text
-name  : 김문정 (Moonjeong Kim)
-role  : Full-Stack Developer
-focus : AI를 활용한 웹 서비스 개발
-motto : 새로운 기술을 자기 주도적으로 학습하고, 문제 해결로 성장합니다
+```yaml
+name: 김문정 (Moonjeong Kim)
+role: Full-Stack Developer
+focus: AI를 활용한 웹 서비스 개발
+motto: 새로운 기술을 자기 주도적으로 학습하고, 문제 해결로 성장합니다
 ```
+
+- 🛠️ Next.js · Supabase 기반의 웹 서비스를 직접 만들고 배포합니다.
+- ☁️ AWS · GCP · Oracle Cloud를 모두 사용해 본 경험이 있습니다.
 
 <br/><br/>
 
@@ -88,6 +89,6 @@ Thank you 💕
 
 <br/>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&&color=gradient&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer)
 
 </div>
