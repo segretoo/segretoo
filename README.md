@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Moonjeong%20Kim&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=60&descColor=ffffff&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:1d5c7a,100:3f9bb0&height=200&section=header&text=Moonjeong%20Kim&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=60&descColor=ffffff&animation=fadeIn)
 
 안녕하세요. <strong>풀스택 개발자 김문정</strong>입니다.
 
@@ -89,6 +89,6 @@ Thank you 💕
 
 <br/>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1d5c7a,100:3f9bb0&height=100&section=footer)
 
 </div>
