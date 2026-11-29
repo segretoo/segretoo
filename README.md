@@ -56,6 +56,14 @@
 
 <br/><br/>
 
+<h2>🚀 Projects 🚀</h2>
+
+<a href="https://cody-log.com"><strong>코디로그 (Cody-Log)</strong></a><br/>
+코디세이 미션 조건과 진행 상황을 한눈에 체크하는 웹 서비스<br/>
+<sub>Next.js · Supabase · Vercel</sub>
+
+<br/><br/>
+
 <h2>💻 Contact Me 💻</h2>
 
 <a href="mailto:segreto8867@gmail.com"> <img src="https://img.shields.io/badge/gmail-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white" /> </a>
