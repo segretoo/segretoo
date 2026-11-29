@@ -4,12 +4,22 @@
 
 <h1>Hi. I'm Moonjeong. 🙌</h1>
 
-안녕하세요. <strong>풀스택 개발자 김문정</strong>입니다.<br>
-"새로운 기술을 자기 주도적으로 학습하고 문제 해결을 통해 지속적으로 성장하는 풀스택 개발자입니다."
+안녕하세요. <strong>풀스택 개발자 김문정</strong>입니다.
 
 <br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=segretoo&color=blue&style=for-the-badge)
+
+<br/><br/>
+
+<h2>👋 About Me 👋</h2>
+
+```text
+name  : 김문정 (Moonjeong Kim)
+role  : Full-Stack Developer
+focus : AI를 활용한 웹 서비스 개발
+motto : 새로운 기술을 자기 주도적으로 학습하고, 문제 해결로 성장합니다
+```
 
 <br/><br/>
 
@@ -58,9 +68,10 @@
 
 <h2>🚀 Projects 🚀</h2>
 
-<a href="https://cody-log.com"><strong>코디로그 (Cody-Log)</strong></a><br/>
-코디세이 미션 조건과 진행 상황을 한눈에 체크하는 웹 서비스<br/>
-<sub>Next.js · Supabase · Vercel</sub>
+| 프로젝트 | 설명 | 스택 |
+|---|---|---|
+| [**성분핏 (IngredientFit)**](https://github.com/segretoo/IngredientFit) | 화장품 성분 기반 맞춤 매칭 서비스 (AI 연동) · 🔧 v2 개편 중 | Next.js · TypeScript · Supabase · Tailwind CSS |
+| [**코디로그 (Cody-Log)**](https://cody-log.com) | 코디세이 미션 조건과 진행 상황을 한눈에 체크하는 웹 서비스 | Next.js · Supabase · Vercel |
 
 <br/><br/>
 
@@ -71,7 +82,7 @@
 <a href="https://velog.io/@segretoo/posts"> <img src="https://img.shields.io/badge/velog-20C997?style=for-the-badge&logo=velog&logoColor=white" /> </a>
 <a href="https://berry-camelotia-3f1.notion.site/118e42e876d9806a983adbf55f401fc9"> <img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /> </a>
 
-<br/><br/><br/><br/>
+<br/><br/>
 
 Thank you 💕
 
